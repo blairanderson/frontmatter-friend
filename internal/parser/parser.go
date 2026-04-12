@@ -23,10 +23,11 @@ type Result struct {
 }
 
 var supportedExtensions = map[string]bool{
-	".md":   true,
-	".html": true,
-	".htm":  true,
-	".markdown": true,
+	".md":        true,
+	".mdx":       true,
+	".html":      true,
+	".htm":       true,
+	".markdown":  true,
 }
 
 // ParseDir walks a directory and extracts frontmatter from supported files.

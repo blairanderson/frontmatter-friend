@@ -110,6 +110,7 @@ ff content/posts/ --format=file-json --output=posts.json
 Parser walks the directory and extracts frontmatter from:
 
 - `.md`
+- `.mdx`
 - `.markdown`
 - `.html`
 - `.htm`

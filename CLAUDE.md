@@ -59,6 +59,6 @@ go mod tidy
 ## Conventions
 
 - New output formats: add a struct implementing `Renderer` interface, register in `renderer.go` registry map
-- Parser supports `.md`, `.html`, `.htm`, `.markdown` extensions
+- Parser supports `.md`, `.mdx`, `.html`, `.htm`, `.markdown` extensions
 - The `testdata/` directory contains sample frontmatter files for manual testing
 - ASCII output must match terminal-table's exact character formatting
